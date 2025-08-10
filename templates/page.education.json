@@ -1,0 +1,110 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_9fDnRz": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_4X8PxT": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/daffodils.jpg",
+            "title": "Daffodils",
+            "text": "<p>The sap that daffodils secrete is toxic to other flowers, so they should be 'conditioned' seperately before being used in mixed bouquets</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_fDTg9a": {
+          "type": "column",
+          "settings": {
+            "title": "Dandelion",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Y3UhCM": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_tyxUe6": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_KbtnqH": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_UeWhQf": {
+          "type": "column",
+          "settings": {
+            "title": "Column",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_4X8PxT",
+        "column_fDTg9a",
+        "column_Y3UhCM",
+        "column_tyxUe6",
+        "column_KbtnqH",
+        "column_UeWhQf"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Common Grocery Store Flowers",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 6,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "multicolumn_9fDnRz"
+  ]
+}

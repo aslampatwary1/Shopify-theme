@@ -1,0 +1,96 @@
+{% schema %}
+{
+  "name": "Logo Gallery",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "logo",
+      "name": "Logo",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "logo_image",
+          "label": "Logo Image"
+        },
+        {
+          "type": "url",
+          "id": "logo_link",
+          "label": "Logo Link"
+        },
+        {
+          "type": "text",
+          "id": "logo_alt_text",
+          "label": "Logo Alt Text"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 20,
+  "presets": [
+    {
+      "name": "Logo Gallery",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="page-width">
+  <div id="logo-gallery-{{ section.id }}" class="logo-gallery-wrapper">
+    <button class="lg-prev" aria-label="Previous logo">&#10094;</button>
+
+    <div class="logo-gallery">
+      {% for block in section.blocks %}
+        {% if block.settings.logo_image %}
+          <div class="lg-item">
+            {% if block.settings.logo_link %}
+              <a href="{{ block.settings.logo_link }}" target="_blank" rel="noopener">
+                <img src="{{ block.settings.logo_image | img_url: '200x' }}" alt="{{ block.settings.logo_alt_text }}">
+              </a>
+            {% else %}
+              <img src="{{ block.settings.logo_image | img_url: '200x' }}" alt="{{ block.settings.logo_alt_text }}">
+            {% endif %}
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    <button class="lg-next" aria-label="Next logo">&#10095;</button>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const galleryWrapper = document.querySelector('#logo-gallery-{{ section.id }}');
+  const gallery = galleryWrapper.querySelector('.logo-gallery');
+  const items = gallery.querySelectorAll('.lg-item');
+  const prevBtn = galleryWrapper.querySelector('.lg-prev');
+  const nextBtn = galleryWrapper.querySelector('.lg-next');
+
+  let currentIndex = 0;
+
+  function showItem(index) {
+    gallery.style.transform = `translateX(-${index * 100}%)`;
+  }
+
+  prevBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex - 1 + items.length) % items.length;
+    showItem(currentIndex);
+  });
+
+  nextBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex + 1) % items.length;
+    showItem(currentIndex);
+  });
+
+  // Optional autoplay for mobile
+  if (window.innerWidth <= 970) {
+    setInterval(() => {
+      currentIndex = (currentIndex + 1) % items.length;
+      showItem(currentIndex);
+    }, 4000);
+  }
+
+  showItem(currentIndex);
+});
+</script>

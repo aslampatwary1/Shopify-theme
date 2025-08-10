@@ -1,0 +1,679 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "ss_wave_2_XDb6ML": {
+      "type": "ss-wave-2",
+      "disabled": true,
+      "settings": {
+        "wave_height": 120,
+        "wave_height_mobile": 80,
+        "wave_animation": true,
+        "wave_rotate": true,
+        "wave_color": "#f5f5f5",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_horizontal": 0,
+        "padding_horizontal_mobile": 0,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0
+      }
+    },
+    "image_banner_QXnYVt": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_c7UcR4": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "DESIGN WITH EASE",
+            "heading_size": "h2"
+          }
+        },
+        "text_RPMaTe": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "buttons_RBkNJf": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "GET YOURS TODAY",
+            "button_link_1": "shopify://products/1-guppy",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_c7UcR4",
+        "text_RPMaTe",
+        "buttons_RBkNJf"
+      ],
+      "custom_css": [
+        ".button {font-weight: bold;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/main.png",
+        "image_overlay_opacity": 10,
+        "image_height": "adapt",
+        "desktop_content_position": "bottom-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-7d0682a4-3e73-446d-9568-d59e2bd26068",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "ss_wave_2_eyazY7": {
+      "type": "ss-wave-2",
+      "settings": {
+        "wave_height": 56,
+        "wave_height_mobile": 48,
+        "wave_animation": true,
+        "wave_rotate": true,
+        "wave_color": "#e7e7e7",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#e7e7e7",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_horizontal": 0,
+        "padding_horizontal_mobile": 0,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0
+      }
+    },
+    "logo_gallery_7Liaqa": {
+      "type": "logo-gallery",
+      "blocks": {
+        "logo_pwDMe6": {
+          "type": "logo",
+          "settings": {
+            "logo_image": "shopify://shop_images/1.jpg",
+            "logo_link": "",
+            "logo_alt_text": "Logo One"
+          }
+        },
+        "logo_izyhx9": {
+          "type": "logo",
+          "settings": {
+            "logo_image": "shopify://shop_images/2.jpg",
+            "logo_link": "",
+            "logo_alt_text": "Logo 2"
+          }
+        },
+        "logo_hDYfTt": {
+          "type": "logo",
+          "settings": {
+            "logo_image": "shopify://shop_images/3.jpg",
+            "logo_link": "",
+            "logo_alt_text": "Logo three"
+          }
+        },
+        "logo_QmH3Yi": {
+          "type": "logo",
+          "settings": {
+            "logo_image": "shopify://shop_images/4.jpg",
+            "logo_link": "",
+            "logo_alt_text": "logo four"
+          }
+        },
+        "logo_bhTnPK": {
+          "type": "logo",
+          "settings": {
+            "logo_image": "shopify://shop_images/5.jpg",
+            "logo_link": "",
+            "logo_alt_text": "logo five"
+          }
+        }
+      },
+      "block_order": [
+        "logo_pwDMe6",
+        "logo_izyhx9",
+        "logo_hDYfTt",
+        "logo_QmH3Yi",
+        "logo_bhTnPK"
+      ],
+      "name": "Logo Gallery",
+      "settings": {}
+    },
+    "multirow_WMPNqq": {
+      "type": "multirow",
+      "blocks": {
+        "row_kBJbaF": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/t2.jpg",
+            "caption": "",
+            "heading": "",
+            "text": "<p><strong>AVOID using Floral Foam- a single use toxic plastic polluting micro particles into our waterways</strong></p><p><strong>Convenient water changes - no more battles at the sink, losing your bouquet's design</strong></p><p><strong>Effective, Efficient - Holds every stem where you want it AND using less</strong></p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "row_b6LMqA": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/t1.jpg",
+            "caption": "",
+            "heading": "",
+            "text": "<p><strong>ONE GUPPY replaces all these single-use ineffective devices</strong></p><p><strong>Eco, can be ReUSED 100's of times</strong></p><p><strong>Save Hundreds of dollars with just ONE purchase</strong></p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_kBJbaF",
+        "row_b6LMqA"
+      ],
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "adapt",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "scheme-1",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "video_tQzq66": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video": "shopify://files/videos/fg 1196A0D8-9FBF-4090-AACB-420EADF820A2.MOV",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_fW88kg": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_GzFKh6": {
+          "type": "heading",
+          "settings": {
+            "heading": "THE #1 FLOWER ARRANGER",
+            "heading_size": "h2"
+          }
+        },
+        "text_6tTLMz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>FloraGUPPY's patented flower arranger, the GUPPY®, outperforms every tool you've ever used. Made from our exclusive, tough, reusable plastic, it's eco-friendly and designed for ages 6 and up. Easy to use and built to last, the Guppy offers a versatile and sustainable solution for all your floral arranging needs.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_E8APNA": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "GET YOURS",
+            "button_link": "shopify://products/1-guppy",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_GzFKh6",
+        "text_6tTLMz",
+        "button_E8APNA"
+      ],
+      "custom_css": [
+        ".button {font-weight: bold;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/gupp2.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-4ace97f9-7525-46a7-ab35-9d34b5829d7a",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 48,
+        "padding_bottom": 16
+      }
+    },
+    "image_with_text_BtB7qq": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_3qPNjq": {
+          "type": "heading",
+          "settings": {
+            "heading": "GLOBAL PATENTED DESIGN",
+            "heading_size": "h2"
+          }
+        },
+        "text_zYY37X": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The Guppy’s patented design combines exclusive compounds for a unique malleable transformation in hot water, adapting to fit any vase. With 58 holes for all stem thicknesses, rounded corners to protect flowers, and a tough 22-gram build, the Guppy offers unmatched support and durability for every floral arrangement.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_3qPNjq",
+        "text_zYY37X"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/patent_5f10799b-a5b8-4b2f-b5ba-47d45fd0f6ae.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-4ace97f9-7525-46a7-ab35-9d34b5829d7a",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 16
+      }
+    },
+    "image_with_text_WcbWeR": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_wa3UEJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"A PRODUCT WHOSE TIME HAS COME\"",
+            "heading_size": "h2"
+          }
+        },
+        "caption_6k8YhU": {
+          "type": "caption",
+          "settings": {
+            "caption": "- canadian gardener magazine",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_9YJeVw": {
+          "type": "text",
+          "settings": {
+            "text": "<p>FloraGUPPY has garnered widespread acclaim for its innovative design, making waves in the floral arrangement industry. Featured in prominent magazines and celebrated by design enthusiasts, FloraGuppy has redefined how people interact with flowers.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_wa3UEJ",
+        "caption_6k8YhU",
+        "text_9YJeVw"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/62FB7332-98E6-47D7-81A8-3DD8CA7538BE.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-4ace97f9-7525-46a7-ab35-9d34b5829d7a",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 16
+      }
+    },
+    "image_with_text_mYD4g9": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_WhYRWD": {
+          "type": "heading",
+          "settings": {
+            "heading": "THE VASE-CHAMELEON YOU NEED!",
+            "heading_size": "h2"
+          }
+        },
+        "text_fyqMQ3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The GUPPY’s innovative malleable material allows it to adapt seamlessly to any vase size. Whether you have a petite bud vase or a grand centerpiece, simply soak the GUPPY in warm water, shape it to fit your desired vessel, and watch as it transforms your floral arrangements.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_WeDgam": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "GET YOURS",
+            "button_link": "shopify://products/1-guppy",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_WhYRWD",
+        "text_fyqMQ3",
+        "button_WeDgam"
+      ],
+      "custom_css": [
+        ".button {font-weight: bold;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/White_Simple_Photo_Collage_Polaroid_Film_Frame_Lifestyle_Feminine_Instagram_Post.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-4ace97f9-7525-46a7-ab35-9d34b5829d7a",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "ss_instafeed_VNpQa8": {
+      "type": "ss-instafeed",
+      "blocks": {
+        "image_gAxtyT": {
+          "type": "image",
+          "settings": {
+            "gallery_photo": "shopify://shop_images/insta1.jpg",
+            "gallery_url": "https://www.instagram.com/p/BuTdBuAnykm/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+          }
+        },
+        "image_DipR7k": {
+          "type": "image",
+          "settings": {
+            "gallery_photo": "shopify://shop_images/insta2.jpg",
+            "gallery_url": "https://www.instagram.com/p/BuTdBuAnykm/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+          }
+        },
+        "image_CKKnCX": {
+          "type": "image",
+          "settings": {
+            "gallery_photo": "shopify://shop_images/insta_3.jpg",
+            "gallery_url": "https://www.instagram.com/p/BuY9USxnOap/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+          }
+        },
+        "image_4mfcd3": {
+          "type": "image",
+          "settings": {
+            "gallery_photo": "shopify://shop_images/insta_4.jpg",
+            "gallery_url": "https://www.instagram.com/p/B2Ku1I8n1-l/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+          }
+        },
+        "image_VwrdF8": {
+          "type": "image",
+          "settings": {
+            "gallery_photo": "shopify://shop_images/insta_5.jpg",
+            "gallery_url": "https://www.instagram.com/p/CJOD5_GJ1mO/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+          }
+        },
+        "image_kYFXgt": {
+          "type": "image",
+          "settings": {
+            "gallery_photo": "shopify://shop_images/Snapinsta.app_337124315_997537854986172_8168095315724298697_n_1080.jpg",
+            "gallery_url": "https://www.instagram.com/p/CqD9IYspmtF/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+          }
+        },
+        "image_hNFr8g": {
+          "type": "image",
+          "settings": {
+            "gallery_photo": "shopify://shop_images/Snapinsta.app_186166625_3519675441591454_4233550445290388126_n_1080.jpg",
+            "gallery_url": "https://www.instagram.com/p/COzDvitjQdL/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+          }
+        },
+        "image_AUXfVm": {
+          "type": "image",
+          "settings": {
+            "gallery_photo": "shopify://shop_images/insta_6.jpg",
+            "gallery_url": "https://www.instagram.com/p/BicD5PxnznF/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+          }
+        }
+      },
+      "block_order": [
+        "image_gAxtyT",
+        "image_DipR7k",
+        "image_CKKnCX",
+        "image_4mfcd3",
+        "image_VwrdF8",
+        "image_kYFXgt",
+        "image_hNFr8g",
+        "image_AUXfVm"
+      ],
+      "custom_css": [
+        ".ss-ig-button {display: none;}",
+        ".ss-instafeed-header {text-indent: 14px; line-height: 60px;}",
+        ".ss-instafeed-hashtag {text-indent: 14px; font-weight: bold;}"
+      ],
+      "settings": {
+        "background-color": "#ffffff",
+        "text-color": "#db703c",
+        "hide_image_mobile": 0,
+        "insta_url": "",
+        "instafeed_title": "Join the movement",
+        "hashtag_title": "#floraguppy",
+        "insta_handle": "",
+        "header_size": 28,
+        "hashtag_size": 28,
+        "handle_size": 12,
+        "padding_image": 16,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "ss_feature_1_Hf3XfP": {
+      "type": "ss-feature-1",
+      "blocks": {
+        "image_kr3PYn": {
+          "type": "image",
+          "settings": {
+            "feature_title": "Fast US Shipping",
+            "feature_text": "<p>Quick delivery across the USA</p>",
+            "feature_image": "shopify://shop_images/delivery.png",
+            "feature_url": "https://section.store/",
+            "hide_image": false
+          }
+        },
+        "image_AqNfFT": {
+          "type": "image",
+          "settings": {
+            "feature_title": "Secure Checkout",
+            "feature_text": "<p>Safe and protected payment process</p>",
+            "feature_image": "shopify://shop_images/security.png",
+            "feature_url": "",
+            "hide_image": false
+          }
+        },
+        "image_dxrDrT": {
+          "type": "image",
+          "settings": {
+            "feature_title": "Hassle-free Returns",
+            "feature_text": "<p>Easy returns for your peace of mind</p>",
+            "feature_image": "shopify://shop_images/commercial.png",
+            "feature_url": "",
+            "hide_image": false
+          }
+        },
+        "image_R4qJXw": {
+          "type": "image",
+          "settings": {
+            "feature_title": "Satisfaction Guaranteed",
+            "feature_text": "<p>Thousands of satisfied customers in over 20 countries</p>",
+            "feature_image": "shopify://shop_images/customer-satisfaction.png",
+            "feature_url": "",
+            "hide_image": false
+          }
+        }
+      },
+      "block_order": [
+        "image_kr3PYn",
+        "image_AqNfFT",
+        "image_dxrDrT",
+        "image_R4qJXw"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "feature_row": 4,
+        "feature_row_mobile": 2,
+        "feature_gap": 100,
+        "feature_gap_mobile": 46,
+        "feature_padding_horizontal": 0,
+        "feature_padding_vertical": 38,
+        "feature_radius": 16,
+        "feature_border_thickness": 0,
+        "feature_shadow": false,
+        "feature_heading_custom": false,
+        "feature_heading_font": "josefin_sans_n4",
+        "feature_heading_size": 14,
+        "feature_heading_size_mobile": 12,
+        "feature_heading_height": 130,
+        "feature_heading_mt": 12,
+        "feature_text_custom": false,
+        "feature_text_font": "josefin_sans_n4",
+        "feature_text_size": 12,
+        "feature_text_size_mobile": 12,
+        "feature_text_height": 130,
+        "feature_text_mt": 4,
+        "feature_icon_size": 60,
+        "feature_icon_size_mobile": 60,
+        "feature_bg": "#ffffff",
+        "feature_border_color": "#000000",
+        "feature_shadow_color": "#000000",
+        "feature_heading_color": "#2e2a39",
+        "feature_text_color": "#000000",
+        "feature_icon_color": "#000000",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 16,
+        "padding_bottom": 16,
+        "padding_horizontal": 0,
+        "padding_horizontal_mobile": 3,
+        "full_width": false,
+        "content_width": 120,
+        "border_thickness": 0,
+        "lazy": true
+      }
+    },
+    "collapsible_content_aUVRB4": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_HMYtbY": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How does one size fit all home vases?",
+            "icon": "none",
+            "row_content": "<p>The GUPPY does an equivalent job of a 'rubber band'. Example: when you buy fresh broccoli, the bunch single stems are bound together using a rubber band creating an hourglass profile. If you were to place the GUPPY into a vase, it is the top-spread or CANOPY that rest on the vase rim- NOT the GUPPY. This is the 'Simple Principle' of 'How the GUPPY works'. </p><p>The GUPPY can be reshaped with warm water to fit smaller or 'unique' shaped vases. Half a GUPPY can also be used to fit a 2\" vase opening.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_b6xPHg": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can the GUPPY be used for silk and dried flowers?",
+            "icon": "none",
+            "row_content": "<p>Yes. The GUPPY is the BEST arranging tool. No more hot glue (and burns). The best feature of the GUPPY, every stem of the silk and dried flowers is not glued into position and can be easily repurposed for new arrangements. No damage to the original stems.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_V94tP7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How many sizes does the GUPPY come in?",
+            "icon": "none",
+            "row_content": "<p>One standard size of 4\" or 10cm will fit vase openings of 3 to 10\".</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_wex4BL": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How long does the GUPPY last?",
+            "icon": "none",
+            "row_content": "<p>Full transparency - we do not know</p><p>Our proprietary plastic formulation has been meticulously engineered for durability, ensuring an extended lifespan with repeated use while maintaining its essential functional properties. While it is difficult to precisely determine the product’s longevity due to the variety of conditions in which it may be utilized, the only notable change observed is a slight reduction in its transparency. However, given that the FloraGUPPY is typically placed within a bouquet, this loss of clarity remains inconspicuous, as it is effectively 'camouflaged' by the surrounding stems.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_HMYtbY",
+        "collapsible_row_b6xPHg",
+        "collapsible_row_V94tP7",
+        "collapsible_row_wex4BL"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 72
+      }
+    }
+  },
+  "order": [
+    "ss_wave_2_XDb6ML",
+    "image_banner_QXnYVt",
+    "ss_wave_2_eyazY7",
+    "logo_gallery_7Liaqa",
+    "video_tQzq66",
+    "multirow_WMPNqq",
+    "image_with_text_fW88kg",
+    "image_with_text_BtB7qq",
+    "image_with_text_WcbWeR",
+    "image_with_text_mYD4g9",
+    "ss_instafeed_VNpQa8",
+    "ss_feature_1_Hf3XfP",
+    "collapsible_content_aUVRB4"
+  ]
+}

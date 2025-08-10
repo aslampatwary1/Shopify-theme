@@ -1,0 +1,124 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement_bar_q48Xtn": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_cWdFfA": {
+          "type": "announcement",
+          "settings": {
+            "text": "FREE SHIPPING ON ALL ORDERS OVER $15",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_cWdFfA"
+      ],
+      "name": "t:sections.announcement-bar.presets.name",
+      "settings": {
+        "color_scheme": "scheme-80133818-7d1a-44b7-bb25-aa4b23bf8a4c",
+        "show_line_separator": true,
+        "show_social": false,
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_tbUVWT": {
+          "type": "announcement",
+          "settings": {
+            "text": "CURRENTLY ONLY AVAILABLE ON AMAZON.COM",
+            "link": ""
+          }
+        },
+        "announcement_ieDYrt": {
+          "type": "announcement",
+          "settings": {
+            "text": "SEARCH: FLORAGUPPY",
+            "link": "https://www.amazon.com/Arranging-Hanataba-Alternative-Patented-Reusable/dp/B0DJYXL2PL/ref=sr_1_1?crid=GH4L7V0VIAPI&dib=eyJ2IjoiMSJ9.ZwAfHZbLeifdSDXH-LwQF-kHTY-TO6vOB6JlH0lxD8YCaS5YiiPYuB_qVTXZwUu3fA3LkuSGYNUDuoekujvwhj_t6-kAgbC4RGjTzKvWouU.GwFvzylcH-CRo8zRVFSGwnB2jSam0wpG4f6pdPnrrRk&dib_tag=se&keywords=FLORAGUPPY&qid=1736244814&sprefix=floragupp%2Caps%2C799&sr=8-1"
+          }
+        },
+        "announcement-bar-0": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "FREE SHIPPING ON ORDERS OVER $15",
+            "link": ""
+          }
+        },
+        "announcement_tipEyH": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "120-DAY HASSLE FREE RETURNS",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_tbUVWT",
+        "announcement_ieDYrt",
+        "announcement-bar-0",
+        "announcement_tipEyH"
+      ],
+      "custom_css": [
+        ".announcement-bar {height: 36px;}"
+      ],
+      "settings": {
+        "color_scheme": "scheme-4ace97f9-7525-46a7-ab35-9d34b5829d7a",
+        "show_line_separator": false,
+        "show_social": false,
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "header": {
+      "type": "header",
+      "custom_css": [
+        "header {font-weight: bold;}",
+        ".header__active-menu-item {background-color: #db703c; color: #ffffff;}",
+        ".header__active-menu-item {padding-inline: 4px;}",
+        ".header__active-menu-item {border-radius: 4px;}",
+        ".header__active-menu-item {text-decoration: none;}"
+      ],
+      "settings": {
+        "logo_position": "middle-left",
+        "menu": "main-menu",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "always",
+        "show_line_separator": true,
+        "color_scheme": "scheme-5",
+        "menu_color_scheme": "scheme-c6d1e81b-760f-4692-b984-d990b2be4e48",
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "enable_customer_avatar": true,
+        "mobile_logo_position": "center",
+        "margin_bottom": 0,
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    }
+  },
+  "order": [
+    "announcement_bar_q48Xtn",
+    "announcement-bar",
+    "header"
+  ]
+}

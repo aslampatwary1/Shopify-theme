@@ -1,0 +1,173 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "inventory_iFQtaJ": {
+          "type": "inventory",
+          "settings": {
+            "text_style": "uppercase",
+            "inventory_threshold": 10,
+            "show_inventory_quantity": true
+          }
+        },
+        "description_9dWJ7x": {
+          "type": "description",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "disabled": true,
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "disabled": true,
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "kaching_bundles_app_block_7wtww3": {
+          "type": "shopify://apps/kaching-bundles/blocks/app-block/6c637362-a106-4a32-94ac-94dcfd68cdb8",
+          "settings": {
+            "product": "{{product}}"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "icon_with_text_zNR7aR": {
+          "type": "icon-with-text",
+          "disabled": true,
+          "settings": {
+            "layout": "horizontal",
+            "icon_1": "none",
+            "image_1": "shopify://shop_images/delivery.png",
+            "heading_1": "Expidited US Shipping",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/security.png",
+            "heading_2": "Safe & Secure Checkout",
+            "icon_3": "truck",
+            "image_3": "shopify://shop_images/commercial.png",
+            "heading_3": "Hassle Free Returns"
+          }
+        },
+        "collapsible_tab_WAxaWn": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How do I use the flower food?",
+            "icon": "none",
+            "content": "<p>Simply dissolve the provided packet of flower food in the recommended amount of water before placing your cut flowers in the vase. Follow the instructions on the packaging for the best results.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_FrTyF6": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Is this flower food safe for all types of flowers?",
+            "icon": "none",
+            "content": "<p>Yes, Chrysal flower food is specially formulated to nourish a wide variety of cut flowers and is safe to use with most floral types, ensuring longevity and vibrant blooms.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_NKDWM3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How long will the flower food keep my flowers fresh?",
+            "icon": "none",
+            "content": "<p>When used correctly, Chrysal flower food can extend the life of your flowers by up to 50%, helping them stay fresh and beautiful for several days longer; however, it still requires a proper water change at least every two days, along with trimming the stems.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "inventory_iFQtaJ",
+        "description_9dWJ7x",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "kaching_bundles_app_block_7wtww3",
+        "buy_buttons",
+        "icon_with_text_zNR7aR",
+        "collapsible_tab_WAxaWn",
+        "collapsible_tab_FrTyF6",
+        "collapsible_tab_NKDWM3"
+      ],
+      "custom_css": [
+        ".product-form__submit {text-transform: uppercase; font-weight: bold;}",
+        ".rte {font-size: 14px; line-height: 1;}",
+        "h1 {font-size: 34px;}"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 24,
+        "padding_bottom": 24
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 68
+      }
+    }
+  },
+  "order": [
+    "main",
+    "related-products"
+  ]
+}

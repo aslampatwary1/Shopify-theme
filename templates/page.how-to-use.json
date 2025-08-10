@@ -1,0 +1,244 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_cacVM6": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_VK6ywt": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step1.png",
+            "title": "STEP 1",
+            "text": "<p>Begin by immersing your FloraGuppy in warm water for about 30 seconds. This softens the unique material, making it easier to manipulate and assemble.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_HtWkwj": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step2.png",
+            "title": "STEP 2",
+            "text": "<p>Take one of the tabs and align it with the corresponding slot hole on the sphere. Gently press the tab into the slot until you feel it snugly fit.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_LdKzqd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step3_34ef40df-6027-4825-bca0-8e8d551cdf4d.png",
+            "title": "STEP 3",
+            "text": "<p>Continue inserting the remaining 7 tabs, ensuring each one clicks securely into place. You should hear a slight click as they lock in, confirming a stable structure.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_tdBnc3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step4_ed5e2526-2fac-402a-9744-6f82c2704e3c.png",
+            "title": "STEP 4",
+            "text": "<p>Once all tabs are connected, pour cold water over the assembled arranger. This will harden the material, solidifying your creation and readying it for beautiful floral arrangements.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_VK6ywt",
+        "column_HtWkwj",
+        "column_LdKzqd",
+        "column_tdBnc3"
+      ],
+      "settings": {
+        "title": "(a) Assembly",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_Eqbkym": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_jRyKrP": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step1desi.png",
+            "title": "STEP 1",
+            "text": "<p>Choose any vase (2-10\") wide</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_WrN4Ez": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step2desi.png",
+            "title": "STEP 2",
+            "text": "<p>Insert stems in a \"V\" parttern</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_iQNRBP": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step3desi.png",
+            "title": "STEP 3",
+            "text": "<p>Exit in a \"^\" pattern</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_rTUJmn": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step4desi.png",
+            "title": "STEP 4",
+            "text": "<p>Remove dowels - choose any vase</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_jRyKrP",
+        "column_WrN4Ez",
+        "column_iQNRBP",
+        "column_rTUJmn"
+      ],
+      "settings": {
+        "title": "(b) Design",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_iGfDLM": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_3DxqYV": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step1wc.png",
+            "title": "STEP 1",
+            "text": "<p>Remove the GUPPY bouquet from the vase.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Di4ny9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step2wc.png",
+            "title": "STEP 2",
+            "text": "<p>Cut off a 1/4\" off the stem tips to reopen clogged and damaged drinking ducts. NEVER allow stems to rest on the bottom of vase where debris and bacteria accumulate.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_CKtKgL": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step3wc.png",
+            "title": "STEP 3",
+            "text": "<p>Rinse vase and cut bouquet stems to rid the accumulated slime and bacteria. Remove any wilted flowers and foliage.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_bPHyPg": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/step4wc.png",
+            "title": "STEP 4",
+            "text": "<p>Return bouquet to the vase you just cleaned OR for a FRESH look, try using another container the bouquet stems (CANOPY) will rest on. Your opportunity to be creative!</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_3DxqYV",
+        "column_Di4ny9",
+        "column_CKtKgL",
+        "column_bPHyPg"
+      ],
+      "settings": {
+        "title": "(c) Maintenance",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "video_FfKUCt": {
+      "type": "video",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "enable_video_looping": false,
+        "video_url": "https://youtu.be/DS9MxnC6D-o?feature=shared",
+        "cover_image": "shopify://shop_images/F43B7857-C026-4265-8073-A10235156220.jpg",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "multicolumn_cacVM6",
+    "multicolumn_Eqbkym",
+    "multicolumn_iGfDLM",
+    "video_FfKUCt"
+  ]
+}

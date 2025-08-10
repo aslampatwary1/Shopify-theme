@@ -1,0 +1,226 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_UCrfPx": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_8AwFWE": {
+          "type": "heading",
+          "settings": {
+            "heading": "James Wong",
+            "heading_size": "h1"
+          }
+        },
+        "caption_yHeqkA": {
+          "type": "caption",
+          "settings": {
+            "caption": "Founder | inventor | ceo",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_8qFbjj": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em><strong>The GUPPY</strong></em>, swimming against an ocean of currents. Starting with it being a completely accidental discovery and even more astonishing, James had no interest in bringing it to the market! </p><p><em><strong>Fast Forward.</strong></em> Two years of family and friends telling him they wanted one and hounding him to sell them, he thought.. ' I might have something here’! </p><p>James spent 25 years in Banking & Finance before he decided to follow his real passion of running his own business. It was the serendipitous invention of the GUPPY that gave him the confidence to do so. He knew he had 'something big and unique' when the global flower community welcomed his ECO innovation- especially now, when the flower industry is under a microscope for all of its single use plastic waste AND transporting fresh flowers around the world (leaving behind a carbon footprint) instead of relying on local sourcing.</p><p>In 2022, FloraGUPPY received the most difficult patent to attain- a Utility Patent from the United States Patent and Trademark Office. Shortly after, in March of 2023- the EU patents were granted. These patents, as well as the huge amount of single use plastic the GUPPY REPLACES confirmed he had made the right career decision. </p><p>\"It was an overnight SUCCESS that only took 6 years to create!\" It's now being called a 'game changer' and the next 'Post-it-note' success story. FloraGUPPY has customers in the United States, United Kingdom, Japan, South Africa and most recently Papua New Guinea! Not too bad for an 'accidental happening' between he and his Chihuahua from hell-Coco.</p><p>James is not satisfied with just success of the GUPPY, he is already developing two new ECO Sustainable, user-friendly- home flower products. He is determined to make FloraGUPPY a Global Brand, a household name and a company that participates and promotes Sustainability.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8AwFWE",
+        "caption_yHeqkA",
+        "text_8qFbjj"
+      ],
+      "custom_css": [
+        ".body {font-size: 15px;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/before.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-4ace97f9-7525-46a7-ab35-9d34b5829d7a",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_fWqtUm": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_P7PYzd": {
+          "type": "heading",
+          "settings": {
+            "heading": "THE SERENDIPITOUS SOLUTION",
+            "heading_size": "h2"
+          }
+        },
+        "text_FczRnm": {
+          "type": "text",
+          "settings": {
+            "text": "<p>I stumbled upon the solution for a 'design tool' while changing water to a gifted bunch of typical boring grocery store carnations.</p><p>The Serendipitous situation occurred in a very brief moment involving - my dog Coco, her chewed up dog ball and a water change.</p><p>One morning while refreshing water to the carnations at the sink, I glanced over at Coco chewing on her ravaged dog ball. It took me a few seconds of processing, then I reached for the ball and threaded the stems through it.</p><p>'Voila.. it worked\"- the stems all held exactly in place, making a bunch of dull carnations into a stunning tabletop arrangement.</p><p>This moment led to the start of a solution three years in the making of a product eventually called- 'the GUPPY'.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_P7PYzd",
+        "text_FczRnm"
+      ],
+      "custom_css": [
+        ".body {font-size: 15px;}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/after.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "",
+        "color_scheme": "scheme-4ace97f9-7525-46a7-ab35-9d34b5829d7a",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_7LjnJy": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_9KaxHN": {
+          "type": "heading",
+          "settings": {
+            "heading": "MISSION STATEMENT",
+            "heading_size": "h1"
+          }
+        },
+        "caption_WFdxyB": {
+          "type": "caption",
+          "settings": {
+            "caption": "🏆 TRUSTED CHOICE FOR PASSIONATE FLOWER HOME ENTHUSIASTS",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_fQNz4a": {
+          "type": "heading",
+          "settings": {
+            "heading": "OUTSTANDING CUSTOMER SERVICE",
+            "heading_size": "h2"
+          }
+        },
+        "text_XW8qxE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We are laser focused on providing a great customer experience and your satisfaction is always top of mind for FloraGUPPY. Your purchase is not just a single transaction. The GUPPY is BUILT TOUGH we will serve you for its lifetime</p>"
+          }
+        },
+        "heading_4Dp6FE": {
+          "type": "heading",
+          "settings": {
+            "heading": "EFFECTIVE & BEST IN CLASS",
+            "heading_size": "h2"
+          }
+        },
+        "text_krfbGf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The GUPPY is the Ultimate DIY home solution for creating stunning floral designs with ease. We have created an EFFECTIVE all-in-one, durable and user-friendly arranging tool unmatched by any other. If you can find a tool that performs better and has as many features 'we will buy it for you!'</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_9KaxHN",
+        "caption_WFdxyB",
+        "heading_fQNz4a",
+        "text_XW8qxE",
+        "heading_4Dp6FE",
+        "text_krfbGf"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-af2bf0ed-22b4-476d-aa2f-01d1d076b499",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_AmgEVF": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_WQVaLF": {
+          "type": "heading",
+          "settings": {
+            "heading": "INNOVATION",
+            "heading_size": "h2"
+          }
+        },
+        "text_Ji6rKb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We are committed to develop New Effective, Efficient and Eco Sustainable exciting products that complement our main offerings.</p><p>Innovation also includes technology synthesis to constantly improving your customer experience. We will always do our best to give you an outstanding experience with adoption of new technological innovations.</p>"
+          }
+        },
+        "heading_c93gyN": {
+          "type": "heading",
+          "settings": {
+            "heading": "OUR ASSURANCE",
+            "heading_size": "h2"
+          }
+        },
+        "text_naxC7W": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our Excellence is backed by hundreds of 'unsolicited' testimonials (stunning arrangement photos posted to #floraguppy), Global PATENTS, Media Features, Floral Industry Influencers, GLOBAL Flower Schools using the GUPPY as a teaching tool and Awards.</p><p>NO OTHER TOOL - we can Assure and Guarantee what FloraGUPPY is promising and offering you.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_WQVaLF",
+        "text_Ji6rKb",
+        "heading_c93gyN",
+        "text_naxC7W"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-af2bf0ed-22b4-476d-aa2f-01d1d076b499",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_UCrfPx",
+    "image_with_text_fWqtUm",
+    "rich_text_7LjnJy",
+    "rich_text_AmgEVF"
+  ]
+}

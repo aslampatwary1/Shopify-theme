@@ -1,0 +1,302 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "custom_css": [
+        "h1 {text-align: center;}"
+      ],
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "collapsible_content_kdpKiJ": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_3KppCT": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Where can I purchase the GUPPY?",
+            "icon": "none",
+            "row_content": "<p>USA residents can purchase on our website <em><strong>(floraguppy.com)</strong></em> and we offer free 4-5 business day tracked USPS delivery on orders over $30 USD. We process your order the same day it is received and forward a tracking number.</p><p><em><strong>Amazon.com</strong></em> for USA and global purchases. Amazon has a worldwide network which offers the fastest, lowest price shipping and guarantee safe delivery.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_FLGK4q": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is the benefit of purchasing on our website?",
+            "icon": "none",
+            "row_content": "<p>Our liberal 120-day return policy allows you to familiarize using the GUPPYs without rushing a decision.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_CWU6YD": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How many sizes does the GUPPY come in?",
+            "icon": "none",
+            "row_content": "<p>One standard size of 4\" or 10cm will fit vase openings of 3 to 10\".</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_8fgLaB": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What size bouquet can ONE GUPPY make?",
+            "icon": "none",
+            "row_content": "<p>A GUPPY can accomodate a small table top arrangement with a few stems to a very large arrangement. (See 'Sabine Darral' Video)</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_jCpNXQ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How does one size fit all home vases?",
+            "icon": "none",
+            "row_content": "<p>The GUPPY does an equivalent job of a 'rubber band'. Example: when you buy fresh broccoli, the bunch single stems are bound together using a rubber band creating an hourglass profile. If you were to place the GUPPY into a vase, it is the top-spread or CANOPY that rest on the vase rim- NOT the GUPPY. This is the 'Simple Principle' of 'How the GUPPY works'. </p><p>The GUPPY can be reshaped with warm water to fit smaller or 'unique' shaped vases. Half a GUPPY can also be used to fit a 2\" vase opening.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_dgYREG": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is assembly required?",
+            "icon": "none",
+            "row_content": "<p>Yes. The GUPPY comes in 2 equal half spheres. One half sphere has 8 connection TABS which snap snug into 8 connection slots.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_CwHPaJ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can the GUPPY be used for silk and dried flowers?",
+            "icon": "none",
+            "row_content": "<p>Yes. The GUPPY is the BEST arranging tool. No more hot glue (and burns). The best feature of the GUPPY, every stem of the silk and dried flowers is not glued into position and can be easily repurposed for new arrangements. No damage to the original stems.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_Wi7QQz": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is the plastic safe & recyclable?",
+            "icon": "none",
+            "row_content": "<p>Our exclusive malleable plastic formula has received the 'Approved Certified Standard' from SGS (General Society of Surveillance) a Swiss multinational company headquartered in Geneva, which provides inspection, verification, testing and certification services globally. SGS certification is recognized as the global benchmark for quality and integrity.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7D4b48": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How long does a GUPPY last?",
+            "icon": "none",
+            "row_content": "<p>Full transparency - we do not know</p><p>Our proprietary plastic formulation has been meticulously engineered for durability, ensuring an extended lifespan with repeated use while maintaining its essential functional properties. While it is difficult to precisely determine the product’s longevity due to the variety of conditions in which it may be utilized, the only notable change observed is a slight reduction in its transparency. However, given that the FloraGUPPY is typically placed within a bouquet, this loss of clarity remains inconspicuous, as it is effectively 'camouflaged' by the surrounding stems.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_3KppCT",
+        "collapsible_row_FLGK4q",
+        "collapsible_row_CWU6YD",
+        "collapsible_row_8fgLaB",
+        "collapsible_row_jCpNXQ",
+        "collapsible_row_dgYREG",
+        "collapsible_row_CwHPaJ",
+        "collapsible_row_Wi7QQz",
+        "collapsible_row_7D4b48"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "🌐 FloraGUPPY Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_Tp43hc": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_K7JyCT": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What are your shipping options?",
+            "icon": "none",
+            "row_content": "<p>We offer standard tracked shipping on our website. For those interested in quicker delivery options within the United States, you can also purchase our products through amazon.com.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_NrkcER": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How long will it take to receive my order?",
+            "icon": "none",
+            "row_content": "<p>Shipping times vary depending on your location and the shipping method selected. Standard Tracked Shipping typically takes 5-8 business days. You will receive an estimated delivery date at checkout.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_K9ak66": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you ship internationally?",
+            "icon": "none",
+            "row_content": "<p>Yes, we offer international shipping to a wide range of countries. Shipping fees and delivery times will vary based on the destination.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_CCcedr": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How much does shipping cost?",
+            "icon": "none",
+            "row_content": "<p>US orders under $30 USD will incur a shipping fee of $3.95. All US orders over $30 USD qualify for free shipping.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_gUQMz4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How can I track my order?",
+            "icon": "none",
+            "row_content": "<p>Once your order has been shipped, you will receive an email with tracking information. You can use this to monitor the delivery status of your package.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_6QXhk6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What should I do if my order hasn't arrived?",
+            "icon": "none",
+            "row_content": "<p>If your order hasn't arrived within the estimated delivery timeframe, please contact our customer support team with your order number, and we’ll assist in tracking it down.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_LMaCan": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if I receive a damaged or incorrect item?",
+            "icon": "none",
+            "row_content": "<p>If your item arrives damaged or if you received the wrong item, please contact our customer service team immediately. We will arrange a replacement or refund.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_84AxNK": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I change my shipping address after placing an order?",
+            "icon": "none",
+            "row_content": "<p>If you need to update your shipping address, please contact our customer service team as soon as possible. We will do our best to accommodate changes before the order is shipped.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_K7JyCT",
+        "collapsible_row_NrkcER",
+        "collapsible_row_K9ak66",
+        "collapsible_row_CCcedr",
+        "collapsible_row_gUQMz4",
+        "collapsible_row_6QXhk6",
+        "collapsible_row_LMaCan",
+        "collapsible_row_84AxNK"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "✈️ Shipping Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_BeLjdf": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_6CwCfN": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What payment methods do you accept?",
+            "icon": "none",
+            "row_content": "<p>We accept a variety of payment methods to make your shopping experience as convenient as possible. You can securely pay using major credit cards such as Visa, MasterCard, and American Express, as well as debit cards. We also offer alternative payment options, including Apple Pay, Google Pay, and Shop Pay. All transactions are encrypted and secure to ensure your personal and payment information is protected.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_TYP7n6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When will my credit card be charged?",
+            "icon": "none",
+            "row_content": "<p>Your credit card will be charged as soon as your order is placed and successfully processed. You will receive an email confirmation with the details of your purchase once the payment has been completed. If there are any issues with the payment, you will be notified immediately to resolve the matter.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_EFq8Yi": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "I have not received my refund yet, why is that?",
+            "icon": "none",
+            "row_content": "<p>If you have not yet received your refund, it may be due to the processing time required by your bank or credit card provider. Once we issue the refund, it can take 5-10 business days for the funds to appear in your account, depending on your financial institution's policies. If it has been longer than this timeframe, please contact your bank or credit card provider to confirm the status of the refund. If you still need assistance, feel free to reach out to our customer support team, and we'll be happy to help.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_Trb8MR": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What currency will be used when I place my order?",
+            "icon": "none",
+            "row_content": "<p>All orders are processed in USD, unless otherwise stated. If you are shopping from a different country, your bank or payment provider may apply their own exchange rate or additional fees. We recommend checking with your payment provider for any currency conversion policies they may have before completing your purchase. You will see the total amount in USD at checkout before finalizing your order.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_6CwCfN",
+        "collapsible_row_TYP7n6",
+        "collapsible_row_EFq8Yi",
+        "collapsible_row_Trb8MR"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "💳 Payment Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collapsible_content_kdpKiJ",
+    "collapsible_content_Tp43hc",
+    "collapsible_content_BeLjdf"
+  ]
+}
